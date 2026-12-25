@@ -8,11 +8,11 @@ Pass the Diploma with the grades your chosen universities ask for, without losin
 
 ## How it works
 
-- The Diploma is **60 credits**: **45 graded credits at level 3** and **15 ungraded credits** at level 2 or 3. You need all 60 to get the Diploma ([accesstohe.ac.uk](https://www.accesstohe.ac.uk/about-access/about-the-diploma), [QAA](https://www.qaa.ac.uk/access-to-he/about-access-to-he/about-the-diploma)).
-- Each graded unit is awarded **Pass, Merit or Distinction**. There is no overall grade ([QAA grading handbook](https://www.qaa.ac.uk/docs/qaa/access-to-he/access-grading-scheme-handbook-section-a-2023.pdf?sfvrsn=f27fac81_12)).
-- Universities may convert grades to UCAS Tariff points. Across 45 credits, all Distinction is 144 points, all Merit 96 and all Pass 48 ([QAA admissions toolkit](https://www.qaa.ac.uk/docs/qaa/about-us/access-to-he-toolkit-admissions.pdf?sfvrsn=a1d6d681_9)). Many courses also specify grades in particular subjects, so read the offer wording.
+- The Diploma is **60 credits**: **45 graded credits at level 3** and **15 ungraded credits** at level 2 or 3. You need all 60 to get the Diploma ([accesstohe.ac.uk](https://www.accesstohe.ac.uk/about-access/about-the-diploma), [QAA specification](https://www.qaa.ac.uk/access-to-he/access-to-he-resources/access-to-he-diploma-specification)).
+- Each graded unit is awarded **Pass, Merit or Distinction**. There is no overall grade ([QAA grading scheme](https://www.qaa.ac.uk/access-to-he/access-to-he-resources/access-to-he-grading-scheme)).
+- Universities may convert grades to UCAS Tariff points. Across 45 credits, all Distinction is 144 points, all Merit 96 and all Pass 48 ([QAA admissions toolkit](https://www.qaa.ac.uk/docs/qaa/about-us/access-to-he-toolkit-admissions.pdf)). Many courses also specify grades in particular subjects, so read the offer wording.
 - It usually takes one year full-time, or two or more part-time ([accesstohe.ac.uk](https://www.accesstohe.ac.uk/about-access/about-the-diploma)).
-- QAA licenses the organisations that approve Access courses in England, Wales and Northern Ireland, and changed how it regulates the Diploma from August 2026 ([QAA](https://www.qaa.ac.uk/access-to-he/regulation-and-licensing/access-to-he-regulation)).
+- Only a course recognised by QAA can use the name "Access to HE" ([accesstohe.ac.uk](https://www.accesstohe.ac.uk/about-access/about-the-diploma)). The recognition scheme covers England, Wales and Northern Ireland ([QAA](https://www.qaa.ac.uk/access-to-he/regulation-and-licensing/access-to-he-regulation)).
 
 ## Choosing a course
 
@@ -29,48 +29,52 @@ Ask each provider:
 
 Then ask your target universities whether they accept **that Diploma** for **that degree**. Some also require GCSE maths or English. Get the answer in writing before you enrol.
 
-The [official guide to choosing a course](https://www.accesstohe.ac.uk/about-access/choosing-the-right-course) links to the course search.
+Use the [official course search](https://www.accesstohe.ac.uk/course-search) to find providers, and read the [guide to choosing a course](https://www.accesstohe.ac.uk/about-access/choosing-the-right-course).
 
 ## Funding in England
 
-An [Advanced Learner Loan](https://www.gov.uk/advanced-learner-loan) can pay your course fees.
+An [Advanced Learner Loan](https://www.gov.uk/advanced-learner-loan) can pay your course fees. Before you borrow, ask the college whether you can get a grant from the adult skills fund instead. A grant is not repaid ([gov.uk](https://www.gov.uk/advanced-learner-loan)).
 
-- You must be 19 or over on the first day of the course, at an approved provider in England. Residency rules apply.
+- You must be 19 or over on the first day of the course, at an approved provider in England. [Residency rules](https://www.gov.uk/advanced-learner-loan/eligibility) apply.
 - It does not depend on income and there is no credit check.
 - It covers fees only, not living costs.
-- You can apply only once for an Access to HE course, so choose carefully.
-- A Loan Bursary Fund, run by providers, may help with costs such as travel, materials and childcare.
-- Interest is charged from the first payment ([terms and conditions](https://www.gov.uk/government/publications/advanced-learner-loan-guide-to-terms-and-conditions-for-students-who-started-on-or-after-1-august-2026/advanced-learner-loan-a-guide-to-terms-and-conditions)). Rates and repayment thresholds change, so check [what you repay](https://www.gov.uk/repaying-your-student-loan/what-you-pay).
+- You can apply [only once for an Access to HE course](https://www.gov.uk/advanced-learner-loan/what-youll-get), so choose carefully.
+- Once your loan is approved, you can ask your provider about the [Loan Bursary Fund](https://www.gov.uk/advanced-learner-loan/bursary-fund) for costs such as travel, materials and childcare.
+- Interest is charged from the first payment. You owe what has been paid to your provider even if you leave the course ([terms and conditions](https://www.gov.uk/government/publications/advanced-learner-loan-guide-to-terms-and-conditions-for-students-who-started-on-or-after-1-august-2026/advanced-learner-loan-a-guide-to-terms-and-conditions)).
+- Repayments can start from the April after you finish or leave the course, when your income is over the threshold ([terms and conditions](https://www.gov.uk/government/publications/advanced-learner-loan-guide-to-terms-and-conditions-for-students-who-started-on-or-after-1-august-2026/advanced-learner-loan-a-guide-to-terms-and-conditions)). That can be while you are on your degree. Check [what you repay](https://www.gov.uk/repaying-your-student-loan/what-you-pay).
 
 ### The write-off rule
 
-If you go on to an eligible higher education course **and complete it**, the outstanding balance of your Access to HE loan is written off ([terms and conditions](https://www.gov.uk/government/publications/advanced-learner-loan-guide-to-terms-and-conditions-for-students-who-started-on-or-after-1-august-2026/advanced-learner-loan-a-guide-to-terms-and-conditions)).
+What you still owe on the loan is written off if you achieve an Access to HE Diploma **and then complete** a higher education course that is eligible for student finance ([terms and conditions](https://www.gov.uk/government/publications/advanced-learner-loan-guide-to-terms-and-conditions-for-students-who-started-on-or-after-1-august-2026/advanced-learner-loan-a-guide-to-terms-and-conditions), [gov.uk](https://www.gov.uk/advanced-learner-loan)).
 
 - Starting a degree is not enough. You have to finish it.
+- **Degrees starting from January 2027 still count.** The law was amended from 1 September 2026 to cover full courses funded through the Lifelong Learning Entitlement ([regulation 19(3)(f)](https://www.legislation.gov.uk/uksi/2009/470/regulation/19)). Single modules do not count, and nor do courses on the government's "ALL-transfer" or "gateway" lists.
 - Voluntary repayments you made before starting higher education are not refunded ([gov.uk](https://www.gov.uk/advanced-learner-loan)).
-- If you do not finish a degree, you repay the loan under its normal terms.
-- Degree funding changes for courses starting from January 2027. Confirm with Student Finance England how the write-off applies to your degree.
+- If you do not complete a higher education course, you repay the loan under its normal terms.
+- Do not assume a degree apprenticeship counts. The rule is about courses taken as a student eligible for student finance, so ask Student Finance England first.
 
 ## Outside England
 
+The Advanced Learner Loan and the write-off above are for courses in England.
+
 | Nation | Where to start |
 |---|---|
-| Wales | [Welsh Government Learning Grant (Further Education)](https://www.gov.wales/welsh-government-learning-grant-further-education-wales-scheme-2026) and your college |
-| Scotland | [SWAP](https://www.scottishwideraccess.org/) access programmes, which are [one-year college courses for adults](https://study.ed.ac.uk/undergraduate/access-edinburgh/adult-learners/scottish-wider-access-programme-swap); [SAAS](https://www.saas.gov.uk/) for higher education funding |
+| Wales | [Further education funding](https://www.studentfinancewales.co.uk/further-education-funding/) from Student Finance Wales, [help with fees](https://www.gov.wales/student-finance-further-education) and your college |
+| Scotland | [SWAP](https://www.scottishwideraccess.org/) access programmes for adults, which are [full-time, one-year college courses](https://study.ed.ac.uk/undergraduate/access-edinburgh/adult-learners/scottish-wider-access-programme-swap); [SAAS](https://www.saas.gov.uk/) for higher education funding |
 | Northern Ireland | [Routes into higher education](https://www.nidirect.gov.uk/articles/routes-higher-education) and your college |
-
-Do not assume anything in the England section applies to you.
 
 ## Studying while employed
 
-**Time needed:** as a planning guess, 30 hours a week or more full-time and 12 to 20 part-time, including classes and independent study. Ask your provider for the real figure.
+The official yardstick is 10 hours of learning per credit ([QAA specification](https://www.qaa.ac.uk/access-to-he/access-to-he-resources/access-to-he-diploma-specification)), so the Diploma is about 600 hours. Over one college year that is roughly 20 hours a week. Over two, roughly 10.
 
-- Full-time study with a full-time job is very hard. Consider part-time study, reduced hours or term-time working.
+**Suggested time:** allow more than the yardstick, perhaps 20 to 30 hours a week full-time and 10 to 15 part-time, including classes. Ask your provider what its students actually spend.
+
+- Full-time study alongside a full-time job is likely to be very hard. Consider part-time study, reduced hours or term-time working.
 - Put every assignment deadline in your calendar in week one, beside your work rota.
 - Tell your employer early about exam and class days.
-- If you fall behind, speak to your tutor before the deadline.
+- If you are falling behind, speak to your tutor before the deadline.
 
-## Step by step
+## Suggested steps
 
 | When | What to do |
 |---|---|
