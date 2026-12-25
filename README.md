@@ -4,8 +4,6 @@
 
 A free roadmap for adults in the UK who want to get into software engineering without A-levels: take an Access to Higher Education Diploma, then a degree, while working a job.
 
-It was written by someone who took this route: an Access to HE Diploma, then a software engineering degree, while working.
-
 > **Disclaimer.** This is one person's guide, not official advice. Rules, fees and dates change. Check the linked official pages before you make a decision or spend money.
 > **Last checked: December 2026.**
 
