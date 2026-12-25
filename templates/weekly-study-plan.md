@@ -24,7 +24,7 @@ Copy this file for each week.
 | Saturday | | | |
 | Sunday | | | |
 
-## Planning rules
+## Planning suggestions
 
 - Put work shifts and classes in first.
 - Give the hardest task your freshest hour.

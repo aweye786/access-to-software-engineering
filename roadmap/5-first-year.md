@@ -6,31 +6,32 @@
 
 Pass the year well, build evidence of your skills and apply for work experience.
 
-## Weekly routine
+## How much time it takes
 
-An example for around 16 hours of paid work. Full-time study is usually expected to take about as long as a full-time job, so be realistic about more hours than this.
+A full-time degree year is usually 120 credits, and one credit stands for about 10 hours of learning ([gov.uk](https://www.gov.uk/student-finance-on-or-after-1-january-2027/eligibility)). That is about 1,200 hours a year, or roughly 35 to 40 a week in term time, counting classes and independent study. Your course handbook is the authority.
+
+## Suggested weekly routine
+
+An example with about 16 hours of paid work, assuming 12 to 15 hours of timetabled classes. It adds up to a week of more than 50 hours, so think hard before taking more shifts.
 
 | Day | Study | Work |
 |---|---|---|
-| Monday | Lectures; 1 hour of review | |
-| Tuesday | Lectures and lab | |
-| Wednesday | 4 hours: lab work and coursework | |
-| Thursday | Lectures; 1 hour of exercises | Evening shift |
-| Friday | 3 hours: coursework | Evening shift |
+| Monday | Classes; 3 hours of review | |
+| Tuesday | Classes and lab; 3 hours of exercises | |
+| Wednesday | 7 hours: lab work and coursework | |
+| Thursday | Classes; 2 hours of exercises | Evening shift |
+| Friday | 5 hours: coursework | Evening shift |
 | Saturday | 1 hour: your own project | Day shift |
-| Sunday | 1 hour: plan next week | Rest |
+| Sunday | 2 hours: review and plan next week | Rest |
 
 Use the [weekly study plan](../templates/weekly-study-plan.md) with your real timetable.
 
-**Time needed:** plan for 35 to 40 hours a week for a full-time course, counting classes and independent study. Your course handbook is the authority.
-
-## Through the year
+## A suggested year
 
 | When | What to do |
 |---|---|
 | Weeks 1 to 4 | Attend everything. Find the handbook, deadlines and support services. |
-| First term | Start coursework the week it is set. Join one society or study group. |
-| Autumn | Write a one-page CV. Look at placements, internships and first-year schemes, as many open early. |
+| Autumn | Start coursework the week it is set. Join one society or study group. Write a one-page CV. Look for placements and internships: deadlines vary, so check each employer's dates early. |
 | Winter | Improve one project. Prepare for any assessments. |
 | Spring | Apply for summer opportunities. Practise coding questions and talking about your projects. |
 | Summer | Internship, placement, paid work or one substantial project. Review the year. |
@@ -59,7 +60,7 @@ Where to look:
 - Your university careers service
 - [Prospects: work experience and internships](https://www.prospects.ac.uk/jobs-and-work-experience/work-experience-and-internships/)
 - [Higherin](https://higherin.com/), formerly RateMyPlacement
-- [Google Summer of Code](https://summerofcode.withgoogle.com/) for paid open source contribution (check eligibility and dates)
+- [Google Summer of Code](https://summerofcode.withgoogle.com/) pays a stipend for open source work by adults who are new to it ([eligibility](https://developers.google.com/open-source/gsoc/faq))
 - Local employers, and the software or data team where you already work
 
 Track each application with its date and outcome. Rejections are normal. Your current job is relevant experience: describe what you were responsible for, without private information about anyone.

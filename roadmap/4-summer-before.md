@@ -8,7 +8,7 @@ Arrive comfortable with Git, the command line, one language and one finished pro
 
 Find out which language your first year uses and pick that one. If you do not know, use Python.
 
-## The 12-week plan
+## Suggested 12-week plan
 
 | Week | Focus | Output |
 |---|---|---|
@@ -25,7 +25,7 @@ Find out which language your first year uses and pick that one. If you do not kn
 | 11 | Project: tests, error handling, one more feature | Code you are happy to show |
 | 12 | Project: README and tidy-up; refresh maths | Published project |
 
-**Time needed:** 8 to 10 hours a week. Keep at least one week free for rest if you can.
+**Suggested time:** 8 to 10 hours a week. Keep at least one week free for rest if you can.
 
 Pick a project from [project ideas](../templates/project-ideas.md). Small and finished beats large and abandoned.
 

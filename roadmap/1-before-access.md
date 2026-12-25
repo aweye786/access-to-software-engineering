@@ -6,9 +6,9 @@
 
 Start the course able to study regularly, handle basic algebra and write simple programs.
 
-## Week by week
+## Suggested week-by-week plan
 
-An eight-week plan. Stretch it to twelve if your job is demanding.
+Eight weeks. Stretch it to twelve if your job is demanding.
 
 | Week | Maths | Programming and computers | Study skills |
 |---|---|---|---|
@@ -21,7 +21,7 @@ An eight-week plan. Stretch it to twelve if your job is demanding.
 | 7 | Basic probability and statistics | Reading error messages and debugging | Plan a 500-word piece and write it |
 | 8 | Review weak topics | Build a small program, such as a quiz or budget tracker | Review your timetable against reality |
 
-**Time needed:** 6 to 8 hours a week. For example, three one-hour weekday sessions and one longer weekend block.
+**Suggested time:** 6 to 8 hours a week. For example, three one-hour weekday sessions and one longer weekend block.
 
 ## Computer basics
 
