@@ -10,7 +10,7 @@ Thank you for helping. Corrections, clearer wording and experience from other ro
 
 ## Rules
 
-- **UK systems:** link an official source next to each factual claim (gov.uk, accesstohe.ac.uk, qaa.ac.uk, ucas.com, or the devolved equivalents). Say which nation it applies to.
+- **UK systems:** link an official source next to each factual claim (gov.uk, legislation.gov.uk, accesstohe.ac.uk, qaa.ac.uk, ucas.com, bcs.org, or the devolved equivalents). Say which nation it applies to.
 - **Changing figures:** do not write in fees, loan amounts, thresholds or deadline dates. Link the official page.
 - **Resources:** free to use, working, and something you would recommend. No affiliate links or advertising.
 - **Writing:** plain British English, short paragraphs, no hype. Write in your own words; do not paste from other sites.

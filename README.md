@@ -4,8 +4,8 @@
 
 A free roadmap for adults in the UK who want to get into software engineering without A-levels: take an Access to Higher Education Diploma, then a degree, while working a job.
 
-> **Disclaimer.** This is one person's guide, not official advice. Rules, fees and dates change. Check the linked official pages before you make a decision or spend money.
-> **Last checked: December 2026.**
+> **Disclaimer.** This is an unofficial guide, not official advice. Rules, fees and dates change. Check the linked official pages before you make a decision or spend money.
+> **Last checked: 25 December 2026** (claims about UK systems, and links to official sources).
 
 ## Who this is for
 
@@ -40,7 +40,7 @@ flowchart TD
 
 ## Contents
 
-| Stage | File | Typical length |
+| Stage | File | Rough length |
 |---|---|---|
 | 0 | [Decide: is this route right for you?](roadmap/0-decide.md) | 2 to 4 weeks |
 | 1 | [Before the Access course](roadmap/1-before-access.md) | 8 to 12 weeks |
@@ -48,6 +48,8 @@ flowchart TD
 | 3 | [Applying to university](roadmap/3-applying.md) | Autumn to summer of your final Access year |
 | 4 | [The summer before](roadmap/4-summer-before.md) | 12 weeks |
 | 5 | [First year while working](roadmap/5-first-year.md) | One academic year |
+
+The lengths for stages 0, 1 and 4 are suggestions.
 
 Also:
 
