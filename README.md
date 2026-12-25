@@ -1,5 +1,7 @@
 # Access to Software Engineering
 
+[![Check links](https://github.com/aweye786/access-to-software-engineering/actions/workflows/links.yml/badge.svg)](https://github.com/aweye786/access-to-software-engineering/actions/workflows/links.yml)
+
 A free roadmap for adults in the UK who want to get into software engineering without A-levels: take an Access to Higher Education Diploma, then a degree, while working a job.
 
 It was written by someone who took this route: an Access to HE Diploma, then a software engineering degree, while working.
